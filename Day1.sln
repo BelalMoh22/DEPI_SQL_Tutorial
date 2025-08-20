@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# SQL Server Management Studio Version 21
+VisualStudioVersion = 17.14.36221.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{4F2E2C19-372F-40D8-9FA7-9D2138C6997A}") = "Day1", "Day1\Day1.ssmssqlproj", "{6AC6C796-D7E3-13A0-466F-C781380D8FE1}"
+EndProject
+Project("{4F2E2C19-372F-40D8-9FA7-9D2138C6997A}") = "Day2", "Day2\Day2.ssmssqlproj", "{889432D9-F82B-B07F-DB86-4E77EA1F3903}"
+EndProject
+Project("{4F2E2C19-372F-40D8-9FA7-9D2138C6997A}") = "Day3", "Day3\Day3.ssmssqlproj", "{4F1BB9D9-C9FB-1760-2540-D1A11E5EC29A}"
+EndProject
+Project("{4F2E2C19-372F-40D8-9FA7-9D2138C6997A}") = "Day4", "Day4\Day4.ssmssqlproj", "{E5C52F1F-16A1-4657-BC68-7B482C564414}"
+EndProject
+Project("{4F2E2C19-372F-40D8-9FA7-9D2138C6997A}") = "Day5", "Day5\Day5.ssmssqlproj", "{672C04AE-8686-EF65-9CD9-05F684F82224}"
+EndProject
+Project("{4F2E2C19-372F-40D8-9FA7-9D2138C6997A}") = "Day6", "Day6\Day6.ssmssqlproj", "{D3669771-65A2-8E29-2D3E-98DF2E927E7A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Default|Default = Default|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6AC6C796-D7E3-13A0-466F-C781380D8FE1}.Default|Default.ActiveCfg = Default
+		{889432D9-F82B-B07F-DB86-4E77EA1F3903}.Default|Default.ActiveCfg = Default
+		{4F1BB9D9-C9FB-1760-2540-D1A11E5EC29A}.Default|Default.ActiveCfg = Default
+		{E5C52F1F-16A1-4657-BC68-7B482C564414}.Default|Default.ActiveCfg = Default
+		{672C04AE-8686-EF65-9CD9-05F684F82224}.Default|Default.ActiveCfg = Default
+		{D3669771-65A2-8E29-2D3E-98DF2E927E7A}.Default|Default.ActiveCfg = Default
+		{EECECAD2-30D2-4793-A40D-028F81CE5369}.Default|Default.ActiveCfg = Default
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C163DFE2-D205-42BD-8A83-4CD1E8950923}
+	EndGlobalSection
+EndGlobal
